@@ -67,22 +67,6 @@ class ProjectSeeder extends Seeder
                 'kategori' => 'Kurikulum',
             ],
             [
-                'title' => 'Sistem Pendataan Ekstrakurikuler',
-                'description' => 'Pengelolaan data keikutsertaan siswa dan nilai kegiatan ekstrakurikuler.',
-                'teknologi' => 'Laravel & Alpine.js',
-                'image' => 'project8.jpg',
-                'status' => 'In Progress',
-                'kategori' => 'Kesiswaan',
-            ],
-            [
-                'title' => 'Sistem Digitalisasi Bank Soal & Modul Ajar',
-                'description' => 'Aplikasi pengarsipan dan pengolahan dokumen bank soal serta modul ajar Kurikulum Merdeka.',
-                'teknologi' => 'Laravel & Bootstrap',
-                'image' => 'project9.jpg',
-                'status' => 'Selesai',
-                'kategori' => 'Kurikulum',
-            ],
-            [
                 'title' => 'Portal Asesmen Nasional (ANBK)',
                 'description' => 'Sistem informasi persiapan dan simulasi teknis pelaksanaan ANBK sekolah.',
                 'teknologi' => 'Laravel & Bootstrap',

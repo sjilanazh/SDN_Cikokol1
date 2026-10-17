@@ -8,7 +8,7 @@
 </head>
 <body class="d-flex flex-column min-vh-100 bg-light">
 
-    <!-- Navbar Merah -->
+    <!-- Navbar -->
     <nav class="navbar navbar-dark bg-danger shadow-sm py-3">
         <div class="container d-flex justify-content-between align-items-center">
             <!-- Judul -->

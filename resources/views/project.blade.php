@@ -32,7 +32,7 @@
                     </div>
                 </div>
 
-                <!-- Footer Tombol Selalu Rata Bawah -->
+                <!-- Footer -->
                 <div class="p-3 pt-0 mt-2">
                     <a href="{{ route('project.show', $project->id) }}" class="btn btn-danger w-100 fw-semibold text-white text-decoration-none">
                         Lihat Detail Proyek

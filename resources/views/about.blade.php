@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="container py-2">
-    <!-- Tentang Kami -->
+    <!-- Tentang sekolah -->
     <div class="text-center mb-5">
         <h2 class="fw-bold text-danger">Tentang SDN Cikokol 1</h2>
         <p class="text-muted fs-5">Mengenal lebih dekat profil, visi misi, dan fasilitas sekolah kami.</p>
