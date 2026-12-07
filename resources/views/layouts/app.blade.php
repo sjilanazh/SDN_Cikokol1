@@ -15,7 +15,7 @@
             <a class="navbar-brand text-white fw-bold m-0" href="{{ route('home') }}">
                 🏫 SDN CIKOKOL 1
             </a>
-            
+
             <!-- Menu -->
             <ul class="navbar-nav d-flex flex-row gap-3 m-0">
                 <li class="nav-item">
@@ -25,7 +25,7 @@
                     <a class="nav-link text-white fw-semibold {{ request()->routeIs('about') ? 'active text-decoration-underline' : '' }}" href="{{ route('about') }}">About Us</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link text-white fw-semibold {{ request()->routeIs('project.index') ? 'active text-decoration-underline' : '' }}" href="{{ route('project.index') }}">Academic Projects</a>
+                    <a class="nav-link text-white fw-semibold {{ request()->routeIs('layanan.index') ? 'active text-decoration-underline' : '' }}" href="{{ route('layanan.index') }}">Layanan</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link text-white fw-semibold {{ request()->routeIs('contact') ? 'active text-decoration-underline' : '' }}" href="{{ route('contact') }}">Contact</a>

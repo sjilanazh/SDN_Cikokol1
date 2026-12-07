@@ -2,10 +2,10 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Project;
+use App\Models\Layanan;
 use Illuminate\Http\Request;
 
-class ProjectController extends Controller
+class LayananController extends Controller
 {
     public function home()
     {
@@ -19,15 +19,14 @@ class ProjectController extends Controller
 
     public function index()
     {
-        // 6 data per halaman
-        $projects = Project::paginate(6);
-        return view('project', compact('projects'));
+        $layanans = Layanan::paginate(10);
+        return view('layanan', compact('layanans'));
     }
-    // Method Baru for Halaman Detail
+
     public function show($id)
     {
-        $project = Project::findOrFail($id);
-        return view('project-detail', compact('project'));
+        $layanan = Layanan::findOrFail($id);
+        return view('layanan-detail', compact('layanan'));
     }
 
     public function contact()
