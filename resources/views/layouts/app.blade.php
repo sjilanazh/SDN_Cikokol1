@@ -25,10 +25,13 @@
                     <a class="nav-link text-white fw-semibold {{ request()->routeIs('about') ? 'active text-decoration-underline' : '' }}" href="{{ route('about') }}">About Us</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link text-white fw-semibold {{ request()->routeIs('layanan.index') ? 'active text-decoration-underline' : '' }}" href="{{ route('layanan.index') }}">Layanan</a>
+                    <a class="nav-link text-white fw-semibold {{ request()->routeIs('layanan.*') ? 'active text-decoration-underline' : '' }}" href="{{ route('layanan.index') }}">Layanan</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link text-white fw-semibold {{ request()->routeIs('contact') ? 'active text-decoration-underline' : '' }}" href="{{ route('contact') }}">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white fw-semibold" href="{{ session('admin_logged_in') ? route('admin.dashboard') : route('login') }}">Admin</a>
                 </li>
             </ul>
         </div>

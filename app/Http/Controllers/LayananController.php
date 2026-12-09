@@ -3,23 +3,25 @@
 namespace App\Http\Controllers;
 
 use App\Models\Layanan;
-use Illuminate\Http\Request;
+use App\Models\ProfilSekolah;
 
 class LayananController extends Controller
 {
     public function home()
     {
-        return view('home');
+        $profil = ProfilSekolah::first();
+        return view('home', compact('profil'));
     }
 
     public function about()
     {
-        return view('about');
+        $profil = ProfilSekolah::first();
+        return view('about', compact('profil'));
     }
 
     public function index()
     {
-        $layanans = Layanan::paginate(10);
+        $layanans = Layanan::latest()->paginate(10);
         return view('layanan', compact('layanans'));
     }
 
@@ -31,6 +33,7 @@ class LayananController extends Controller
 
     public function contact()
     {
-        return view('contact');
+        $profil = ProfilSekolah::first();
+        return view('contact', compact('profil'));
     }
 }
